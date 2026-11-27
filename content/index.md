@@ -9,6 +9,10 @@ Personal set of notes and tools for my VESC based e-bike or other scooter/VESC b
 
 ## Pages
 
+### [[VESC Error Codes]]
+
+List of Errors and its equivalent code in VESC, most useful for Ninebot G30 or equivalent bridges, where the matching int is printed on the screen on throw.
+
 ### [[Advanced VESC Tuning Guide]]
 
 Observer tuning, saturation compensation, sampling modes, sensorless transition optimization, HFI, MTPA, overmodulation and field weakening.
